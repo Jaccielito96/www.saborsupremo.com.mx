@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>J. Supremo - Sabores Auténticos de México</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #0f0320, #1a0940);
+      color: #fff;
+    }
+    header, section {
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    h1, h2 {
+      font-size: 2.5em;
+      background: linear-gradient(to right, #d28af1, #ffaf79);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    h3 {
+      color: #fff;
+    }
+    .flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 30%;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    .product-img {
+      max-width: 250px;
+    }
+    .image-placeholder {
+      width: 250px;
+      height: 250px;
+      background: #333;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+    }
+    footer {
+      background: #1a0940;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* ====== CSS AGREGADO (NO SE BORRÓ NADA) ====== */
+    img {
+      display: block !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+
+    img[style*="left"],
+    img[style*="right"],
+    img[style*="position"] {
+      left: auto !important;
+      right: auto !important;
+    }
+
+    footer img,
+    section img,
+    div img {
+      display: block !important;
+      margin: 20px auto !important;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="https://ropapaola.webcindario.com/Untitled%20%E2%80%91%20Made%20with%20FlexClip%20(1).gif" style="width:130px;height:70px;">
+    <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+      <div style="flex: 1; min-width: 250px;">
+        <h1>J. Supremo - Sabores Auténticos de México</h1>
+        <p>Descubre la esencia de México en cada cucharada de nuestro mole en polvo artesanal y otros productos. Calidad y tradición que realzan tus platillos.</p>
+      </div>
+
+      <div style="flex-shrink: 0;">
+        <div style="position: relative; left:30px;">
+          <footer>
+            <img src="https://cris2.webcindario.com/Captura%20de%20pantalla%202025-06-02%20202213.png" style="width:320px;height:320px;">
+          </footer>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="card">
+    <center>
+      <h3>Origen</h3>
+      <p>Fundada en León, Guanajuato para exaltar la tradición culinaria mexicana con más de 5 años de experiencia.</p>
+    </center>
+  </div>
+
+  <div class="card">
+    <center>
+      <h3>Compromiso</h3>
+      <p>Utilizamos ingredientes 100% naturales y procesos que mantienen la autenticidad del mole artesanal.</p>
+    </center>
+  </div>
+
+  <div class="card">
+    <center>
+      <h3>Misión Cultural</h3>
+      <p>Preservar y difundir la riqueza gastronómica mexicana, llevando el mole auténtico a todos los rincones.</p>
+    </center>
+  </div>
+
+  <section>
+    <h2>Nuestro Mole en Polvo</h2>
+    <div class="flex">
+      <div>
+        <p>Elaborado con receta familiar transmitida por generaciones, nuestro mole conserva el sabor y aroma auténtico debido a un proceso especial de deshidratación.</p>
+        <p>Es práctico al no requerir refrigeración después de abierto. Ofrecemos presentaciones desde 100g hasta 1kg para todas tus necesidades.</p>
+        <ul>
+          <li>Receta tradicional artesanal</li>
+          <li>Sabores intensos y naturales</li>
+          <li>Presentaciones variadas</li>
+          <li>Ideal para platillos clásicos e innovadores</li>
+        </ul>
+      </div>
+
+      <div style="position: relative;top:30px;">
+        <div style="position: relative; left: 200px;">
+          <footer>
+            <img src="https://imgproxy.gamma.app/resize/quality:80/resizing_type:fit/width:1200/https://cdn.gamma.app/emlbt1bvydy7fvr/87b94df54fe4453aae8287e8b9f6cb80/original/Mole_Negro-removebg-preview.png">
+          </footer>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <footer>
+      <h2>Otros Productos Destacados</h2>
+      <ul>
+        <li><strong>Chocolate Artesanal:</strong> Variedad en tablillas, polvo hechos con cacao mexicano selecto.</li>
+        <li><strong>Café de Altura:</strong> Gran selección de cafés tostados y molidos de las mejores regiones de Oaxaca y Veracruz.</li>
+        <li><strong>Variedades de Mole:</strong> Ofrecemos mole poblano, negro y verde para cada gusto.</li>
+        <li><strong>Kits de Regalo:</strong> Selección premium ideal para obsequios con productos tradicionales.</li>
+        <img src="https://cris2.webcindario.com/Captura%20de%20pantalla%202025-06-02%20205345.png" style="width:320px;height:500px;">
+      </ul>
+    </footer>
+  </section>
+
+  <section>
+    <footer>
+      <h2>Misión, Visión y Valores</h2>
+      <h3>Misión</h3>
+      <p>Compartir la gastronomía mexicana con productos artesanales que preservan tradiciones ancestrales.</p>
+      <h3>Visión</h3>
+      <p>Ser líder global reconocida por la calidad y autenticidad del mole y otros productos tradicionales.</p>
+      <h3>Valores</h3>
+      <ul>
+        <li>Autenticidad</li>
+        <li>Tradición</li>
+        <li>Excelencia</li>
+        <li>Innovación</li>
+        <li>Compromiso cultural</li>
+        <li>Responsabilidad social</li>
+        <img src="https://cris2.webcindario.com/Captura%20de%20pantalla%202025-06-02%20205859.png" style="width:500px;height:200px;">
+      </ul>
+    </footer>
+  </section>
+
+  <section>
+    <footer>
+      <h2>Testimonios de Clientes</h2>
+      <ul>
+        <li>"El mejor mole en polvo que he probado, sabor auténtico y muy práctico." - María G., CDMX</li>
+        <li>"Excelente producto, natural y muy delicioso." - Carlos R., Guadalajara</li>
+        <li>"Nunca falta en mi cocina desde que lo descubrí." - Laura S., Monterrey</li>
+        <li>"Versátil y fácil de preparar." - Roberto M., León</li>
+        <img src="https://cris2.webcindario.com/Captura%20de%20pantalla%202025-06-02%20210130.png" style="width:320px;height:500px;">
+      </ul>
+    </footer>
+  </section>
+
+  <section>
+    <footer>
+      <h2>Conviértete en Distribuidor</h2>
+      <ol>
+        <li><strong>Oportunidad de negocio:</strong> Productos con alta demanda y márgenes atractivos.</li>
+        <li><strong>Capacitación y apoyo:</strong> Programa completo para tu éxito.</li>
+        <li><strong>Territorios exclusivos:</strong> Disponibilidad por región.</li>
+        <li><strong>Contacto directo:</strong> Solicita muestras gratis y material promocional.</li>
+      </ol>
+    </footer>
+  </section>
+
+  <footer>
+    <h2>Contacto y Redes Sociales</h2>
+    <p><strong>Dirección:</strong> León, Guanajuato</p>
+    <p><strong>Teléfonos:</strong> 563 788 4084 / 442 120 9043</p>
+    <p><strong>Correo:</strong> contacto@jsupremo.com</p>
+    <p><strong>Horario:</strong> Lunes a Viernes de 9:00 a 20:00</p>
+    <a href="https://www.instagram.com/supremo_oficial/"><p><strong>Instagram:</strong> @Supremo_oficial</p></a>
+    <a href="https://www.tiktok.com/@supremo_oficial6?_t=ZS-8wt0jtkj4XX&_r=1"><p><strong>TikTok:</strong> @Supremo_oficial6</p></a>
+    <p><strong>LinkedIn:</strong> Supremo</p>
+    <p><strong>Mercado Libre:</strong> J. Supremo</p>
+  </footer>
+
+  <footer>
+    <h2>Productos y Calidad J. Supremo</h2>
+    <p>En J. Supremo ofrecemos mole en polvo excepcional, café de altura y chocolate artesanal con pasión por la excelencia y tradición.</p>
+    <img src="https://cris2.webcindario.com/Captura%20de%20pantalla%202025-06-02%20211142.png" style="width:450px;height:500px;">
+  </footer>
+</body>
+</html>
